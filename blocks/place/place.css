@@ -1,0 +1,6 @@
+.place {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  min-height: 534px;
+  background-color: var(--color-bg-secondary);
+}

@@ -1,0 +1,7 @@
+.place__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 64px 70px 84px;
+  box-sizing: border-box;
+}

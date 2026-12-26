@@ -9,3 +9,10 @@
 @import url(../blocks/banner/__subtitle/banner__subtitle.css);
 @import url(../blocks/banner/__title/banner__title.css);
 @import url(../blocks/banner/__image/banner__image.css);
+@import url(../blocks/place/place.css);
+@import url(../blocks/place/__image-wrap/place__image-wrap.css);
+@import url(../blocks/place/__image/place__image.css);
+@import url(../blocks/place/__content/place__content.css);
+@import url(../blocks/place/__title/place__title.css);
+@import url(../blocks/place/__paragraphs/place__paragraphs.css);
+@import url(../blocks/place/__text/place__text.css);
