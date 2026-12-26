@@ -4,4 +4,9 @@
   font-weight: 700;
   line-height: 1.25;
   text-decoration: none;
+  transition: opacity .3s ease;
+}
+
+.header__link:hover {
+  opacity: .6;
 }
