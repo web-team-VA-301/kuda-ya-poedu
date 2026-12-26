@@ -1,0 +1,7 @@
+.banner__image {
+  width: 356px;
+  height: 356px;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}

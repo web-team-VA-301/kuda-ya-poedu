@@ -1,0 +1,8 @@
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 88px 140px 134px 70px;
+  box-sizing: border-box;
+}
