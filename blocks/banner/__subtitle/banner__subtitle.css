@@ -1,0 +1,9 @@
+.banner__subtitle {
+  margin: 0 0 30px;
+  color: var(--color-text-accent);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
