@@ -5,3 +5,18 @@
   display: block;
   flex-shrink: 0;
 }
+
+@media screen and (max-width: 1024px) {
+  .banner__image {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .banner__image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+}

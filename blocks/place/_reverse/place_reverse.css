@@ -1,3 +1,9 @@
 .place_reverse .place__image-wrap {
   order: 1;
 }
+
+@media screen and (max-width: 768px) {
+  .place_reverse .place__image-wrap {
+    order: 0;
+  }
+}
