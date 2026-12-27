@@ -4,3 +4,9 @@
   font-weight: 700;
   line-height: 1.25;
 }
+
+@media screen and (max-width: 768px) {
+  .place__title {
+    font-size: 26px;
+  }
+}

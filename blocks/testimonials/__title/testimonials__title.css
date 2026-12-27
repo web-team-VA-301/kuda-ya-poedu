@@ -5,3 +5,16 @@
   font-weight: 700;
   line-height: 1.28;
 }
+
+@media screen and (max-width: 1024px) {
+  .testimonials__title {
+    margin-bottom: 64px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .testimonials__title {
+    margin-bottom: 40px;
+    font-size: 26px;
+  }
+}
