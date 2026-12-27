@@ -1,0 +1,13 @@
+.place {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  min-height: 534px;
+  background-color: var(--color-bg-secondary);
+}
+
+@media screen and (max-width: 768px) {
+  .place {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+}

@@ -1,0 +1,13 @@
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 618px;
+  background-color: #fecda7;
+}
+
+@media screen and (max-width: 768px) {
+  .footer {
+    min-height: 280px;
+  }
+}
