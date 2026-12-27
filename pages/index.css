@@ -16,3 +16,4 @@
 @import url(../blocks/place/__title/place__title.css);
 @import url(../blocks/place/__paragraphs/place__paragraphs.css);
 @import url(../blocks/place/__text/place__text.css);
+@import url(../blocks/place/_reverse/place_reverse.css);
